@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.4.0
+
+### Changed
+
+- `@typescript-eslint/scope-manager` and `@typescript-eslint/visitor-keys` move from 8.72.2 to 8.77.0.
+
 ## 1.3.0
 
 ### Changed
